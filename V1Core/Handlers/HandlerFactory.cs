@@ -4,7 +4,7 @@ using System.Text;
 
 namespace V1Core.Handlers
 {
-    internal class HandlerFactory
+    public class HandlerFactory
     {
     }
 }

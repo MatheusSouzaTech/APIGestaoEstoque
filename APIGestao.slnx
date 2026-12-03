@@ -1,4 +1,5 @@
 <Solution>
   <Project Path="APIGestao/APIGestao.csproj" />
+  <Project Path="Models/Models.csproj" Id="81ab0277-b4b3-4a45-8596-a6e9e3918c0d" />
   <Project Path="V1Core/V1Core.csproj" />
 </Solution>
