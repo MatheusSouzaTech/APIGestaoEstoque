@@ -1,4 +1,5 @@
-﻿using Models.Models;
+﻿using Microsoft.EntityFrameworkCore;
+using Models.Models;
 
 public class MovimentacoesHandler
 {
@@ -46,11 +47,10 @@ public class MovimentacoesHandler
         return true;
     }
 
-    public async Task<List<HistoricoMovimentacoes>> ListarHistoricoMovimentacoesPorProdutoId(int produtoId)
+    public async Task<HistoricoMovimentacoes> ListarHistoricoMovimentacoesPorProdutoId(int produtoId)
     {
         return await _handlerFactory.Context.HistoricoMovimentacoes
-            .Where(m => m.ProdutoId == produtoId)
-            .ToListAsync();
+            .FirstOrDefaultAsync(p => p.ProdutoId == produtoId);
     }
 
     public async Task<List<HistoricoMovimentacoes>> ListarHistoricoMovimentacoesPorUsuario(string usuarioResponsavel)
