@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="APIGestao/APIGestao.csproj" />
+  <Project Path="V1Core/V1Core.csproj" />
+</Solution>
