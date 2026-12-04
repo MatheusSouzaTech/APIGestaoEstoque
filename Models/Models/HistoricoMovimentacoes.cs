@@ -12,7 +12,7 @@ namespace Models.Models
         public int Quantidade { get; set; }
         public DateTime DataMovimentacao { get; set; }
         public TipoMovimentacao TipoMovimentacao { get; set; }
-        public string UsuarioResponsavel { get; set; }
+        public int IdUsuarioResponsavel { get; set; }
         public string Observacoes { get; set; }
 
     }

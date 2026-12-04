@@ -24,7 +24,7 @@ public class ProdutosHandler
         }
     }
 
-    public async Task<Produtos?> ListarProduto(int id)
+    public async Task<Produtos?> ObterProduto(int id)
     {
         try
         {
@@ -32,7 +32,7 @@ public class ProdutosHandler
         }
         catch (Exception ex)
         {
-            throw new Exception($"Erro ao listar produto: {ex.Message}");
+            throw new Exception($"Erro ao listar produto: {ex.Message}";
         }
     }
 

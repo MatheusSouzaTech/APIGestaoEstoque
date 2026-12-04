@@ -21,7 +21,7 @@ public class UsuariosHandler
 
     }
 
-    public async Task<Usuarios?> ListarUsuario(int id)
+    public async Task<Usuarios?> ObterUsuario(int id)
     {
         try
         {
