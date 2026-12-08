@@ -23,4 +23,15 @@
     <ProjectReference Include="..\Models\Models.csproj" />
   </ItemGroup>
 
+
+
+	<ItemGroup>
+		<None Update="DependenceInjection\appsettings.json">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+			<CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+		</None>
+	</ItemGroup>
+
+
+
 </Project>

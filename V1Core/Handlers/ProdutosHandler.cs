@@ -32,7 +32,7 @@ public class ProdutosHandler
         }
         catch (Exception ex)
         {
-            throw new Exception($"Erro ao listar produto: {ex.Message}";
+            throw new Exception($"Erro ao listar produto: {ex.Message}");
         }
     }
 

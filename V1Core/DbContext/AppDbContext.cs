@@ -3,7 +3,7 @@ using Models.Models;
 
 public class AppDbContext : _MyBaseContext
 {
-    public AppDbContext(DbContextOptions<_MyBaseContext> options, string connectionString) : base(options, connectionString)
+    public AppDbContext(DbContextOptions<AppDbContext> options) : base(options)
     {
     }
 
